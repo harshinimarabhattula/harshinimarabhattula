@@ -385,6 +385,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Always be a first rate version of yourself and not a second rate version of someone else."*
-> — Judy Garland
+> *"What would life be if we had no courage to attempt anything?"*
+> — Vincent van Gogh
