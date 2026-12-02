@@ -391,6 +391,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"The first half of life is devoted to forming a healthy ego, the second half is going inward and letting go of it."*
-> — Carl Jung
+> *"Your vision will become clear only when you can look into your own heart."*
+> — Lolly Daskal
