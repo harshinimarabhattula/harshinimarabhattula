@@ -393,6 +393,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Your vision will become clear only when you can look into your own heart."*
-> — Lolly Daskal
+> *"A Rolling Stone Gathers No Moss."*
+> — Publilius Syrus
