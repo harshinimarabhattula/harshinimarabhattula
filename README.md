@@ -395,6 +395,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"A Rolling Stone Gathers No Moss."*
-> — Publilius Syrus
+> *"Love is the expression of one's values."*
+> — Ayn Rand
