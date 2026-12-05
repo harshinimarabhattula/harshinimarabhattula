@@ -397,6 +397,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Love is the expression of one's values."*
-> — Ayn Rand
+> *"When you rise in the morning, form a resolution to make the day a happy one for a fellow creature."*
+> — Sydney Smith
