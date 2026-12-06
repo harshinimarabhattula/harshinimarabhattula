@@ -399,6 +399,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"When you rise in the morning, form a resolution to make the day a happy one for a fellow creature."*
-> — Sydney Smith
+> *"Success is built sequentially. It's one thing at a time."*
+> — Gary Keller
