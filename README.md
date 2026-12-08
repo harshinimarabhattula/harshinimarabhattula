@@ -401,6 +401,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Success is built sequentially. It's one thing at a time."*
-> — Gary Keller
+> *"It's not how much we give but how much love we put into giving."*
+> — Mother Teresa
