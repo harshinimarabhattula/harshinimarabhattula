@@ -403,6 +403,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"It's not how much we give but how much love we put into giving."*
-> — Mother Teresa
+> *"It is during our darkest moments that we must focus to see the light."*
+> — Aristotle
