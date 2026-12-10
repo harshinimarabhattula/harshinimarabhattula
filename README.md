@@ -405,6 +405,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"It is during our darkest moments that we must focus to see the light."*
-> — Aristotle
+> *"Be happy now, without reason - or you never will be at all."*
+> — Dan Millman
