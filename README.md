@@ -407,6 +407,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Be happy now, without reason - or you never will be at all."*
-> — Dan Millman
+> *"Don't criticize what you can't understand."*
+> — Bob Dylan
