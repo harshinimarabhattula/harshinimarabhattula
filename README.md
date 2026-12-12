@@ -409,6 +409,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Don't criticize what you can't understand."*
-> — Bob Dylan
+> *"Would you rather live your life according to the approval of others or aligned with your truth and your dreams?"*
+> — Robin Sharma
