@@ -411,6 +411,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Would you rather live your life according to the approval of others or aligned with your truth and your dreams?"*
-> — Robin Sharma
+> *"Happiness is a gift and the trick is not to expect it, but to delight in it when it comes."*
+> — Charles Dickens
