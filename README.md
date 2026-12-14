@@ -413,6 +413,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Happiness is a gift and the trick is not to expect it, but to delight in it when it comes."*
-> — Charles Dickens
+> *"The biggest room in the world is the room for improvement."*
+> — Unknown
