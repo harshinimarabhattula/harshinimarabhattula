@@ -415,6 +415,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"The biggest room in the world is the room for improvement."*
-> — Unknown
+> *"Take interest and even delight in doing the small things well."*
+> — Jim Rohn
