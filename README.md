@@ -417,6 +417,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Take interest and even delight in doing the small things well."*
-> — Jim Rohn
+> *"I can't change the direction of the wind, but I can adjust my sails to always reach my destination."*
+> — Colin R. Davis
