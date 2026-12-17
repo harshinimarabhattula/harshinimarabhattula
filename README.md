@@ -419,6 +419,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"I can't change the direction of the wind, but I can adjust my sails to always reach my destination."*
-> — Colin R. Davis
+> *"Life is filled with secrets. You can't learn them all at once."*
+> — Dan Brown
