@@ -421,6 +421,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Life is filled with secrets. You can't learn them all at once."*
-> — Dan Brown
+> *"If a man knows not to which port he sails, no wind is favorable."*
+> — Seneca
