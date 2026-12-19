@@ -423,6 +423,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"If a man knows not to which port he sails, no wind is favorable."*
-> — Seneca
+> *"Reality is nothing but a collective hunch."*
+> — Lily Tomlin
