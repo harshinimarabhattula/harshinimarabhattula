@@ -425,6 +425,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Reality is nothing but a collective hunch."*
-> — Lily Tomlin
+> *"You cannot find peace by avoiding life."*
+> — Virginia Woolf
