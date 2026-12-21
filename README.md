@@ -427,6 +427,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"You cannot find peace by avoiding life."*
-> — Virginia Woolf
+> *"Troubles are often the tools by which God fashions us for better things."*
+> — Henry Ward Beecher
