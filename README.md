@@ -429,6 +429,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Troubles are often the tools by which God fashions us for better things."*
-> — Henry Ward Beecher
+> *"If it is not right, do not do it, if it is not true, do not say it."*
+> — Marcus Aurelius
