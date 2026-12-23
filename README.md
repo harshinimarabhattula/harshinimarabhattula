@@ -431,6 +431,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"If it is not right, do not do it, if it is not true, do not say it."*
-> — Marcus Aurelius
+> *"Among the things you can give and still keep are your word, a smile, and a grateful heart."*
+> — Zig Ziglar
