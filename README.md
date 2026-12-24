@@ -433,6 +433,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Among the things you can give and still keep are your word, a smile, and a grateful heart."*
-> — Zig Ziglar
+> *"We must have strong minds, ready to accept facts as they are."*
+> — Harry S. Truman
