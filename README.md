@@ -435,6 +435,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"We must have strong minds, ready to accept facts as they are."*
-> — Harry S. Truman
+> *"A wise man will be master of his mind, a fool will be its slave."*
+> — Publilius Syrus
