@@ -437,6 +437,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"A wise man will be master of his mind, a fool will be its slave."*
-> — Publilius Syrus
+> *"The more you take responsibility for your past and present, the more you are able to create the future you seek."*
+> — Celestine Chua
