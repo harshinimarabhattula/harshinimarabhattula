@@ -439,6 +439,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"The more you take responsibility for your past and present, the more you are able to create the future you seek."*
-> — Celestine Chua
+> *"Thinking is the hardest work there is, which is probably the reason why so few engage in it."*
+> — Henry Ford
