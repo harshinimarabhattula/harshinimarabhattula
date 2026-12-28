@@ -441,6 +441,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Thinking is the hardest work there is, which is probably the reason why so few engage in it."*
-> — Henry Ford
+> *"If the happiness and prosperity of other people depend on you, you have nothing to fear anymore."*
+> — Robert Greene
