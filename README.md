@@ -443,6 +443,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"If the happiness and prosperity of other people depend on you, you have nothing to fear anymore."*
-> — Robert Greene
+> *"It is better to disappoint people with the truth than to appease them with a lie."*
+> — Simon Sinek
