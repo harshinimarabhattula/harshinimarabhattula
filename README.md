@@ -445,6 +445,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"It is better to disappoint people with the truth than to appease them with a lie."*
-> — Simon Sinek
+> *"Leadership is solving problems"*
+> — Colin Powell
