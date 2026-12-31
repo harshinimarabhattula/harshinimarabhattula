@@ -447,6 +447,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Leadership is solving problems"*
-> — Colin Powell
+> *"Don't explain your philosophy. Embody it."*
+> — Epictetus
