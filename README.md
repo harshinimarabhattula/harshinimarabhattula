@@ -449,6 +449,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"Don't explain your philosophy. Embody it."*
-> — Epictetus
+> *"If you take responsibility for yourself you will develop a hunger to accomplish your dream."*
+> — Les Brown
