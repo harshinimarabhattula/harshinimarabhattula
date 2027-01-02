@@ -451,6 +451,8 @@ Mission  : Automate Everything. Break Nothing.
 
 
 
+
+
 ## 💬 Today's DevOps Motivation
-> *"If you take responsibility for yourself you will develop a hunger to accomplish your dream."*
-> — Les Brown
+> *"How to get more opportunity: Create more opportunity for others."*
+> — Jack Butcher
